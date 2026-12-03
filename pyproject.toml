@@ -44,7 +44,7 @@ dev = [
     "responses==0.26.3",
     "ruff==0.16.10",
     "types-certifi==2021.10.8.3",
-    "types-requests==2.33.0.20261006",
+    "types-requests==2.33.0.20261030",
 ]
 
 [tool.hatch.version]
